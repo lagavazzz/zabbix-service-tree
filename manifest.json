@@ -4,7 +4,7 @@
 	"name": "Service tree",
 	"version": "1.2.0",
 	"namespace": "ServiceTree",
-	"author": "Service tree module contributors",
+	"author": "Aleksandrs Petrovs-Gavrilovs",
 	"description": "Expandable service tree with SLA bars, status timeline and SLI-per-period graphs.",
 	"actions": {
 		"servicetree.list": {
